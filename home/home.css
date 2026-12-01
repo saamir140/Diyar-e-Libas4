@@ -256,6 +256,25 @@ summary::marker { color: var(--olive); }
 .floating-whatsapp:focus-visible { outline: 2px solid var(--olive-dark); box-shadow: 0 0 0 4px var(--paper); }
 .floating-whatsapp svg { width: 27px; height: 27px; }
 
+.floating-instagram {
+  position: fixed;
+  z-index: 3;
+  right: calc(74px + env(safe-area-inset-right));
+  bottom: calc(14px + env(safe-area-inset-bottom));
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #fffaf0;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  color: #fff;
+  box-shadow: 0 3px 12px #20261d33;
+}
+.floating-instagram:hover { filter: brightness(.92); }
+.floating-instagram:focus-visible { outline: 2px solid var(--olive-dark); box-shadow: 0 0 0 4px var(--paper); }
+.floating-instagram svg { width: 26px; height: 26px; }
+
 @media (max-width: 700px) {
   .header-content { grid-template-columns: minmax(0, 1fr) auto; min-height: 0; gap: 0 10px; padding-top: 8px; }
   .header-content .wordmark { display: grid; align-content: center; min-height: 44px; }
