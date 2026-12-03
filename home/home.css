@@ -312,3 +312,33 @@ summary::marker { color: var(--olive); }
   .assurances strong { min-height: 3.1em; }
   .assurances li { font-size: .72rem; }
 }
+
+/* Homepage contact mockup */
+.header-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px 8px;
+  padding-block: 4px 8px;
+  border-top: 1px solid var(--line);
+}
+.header-contact-link, .header-contact-gmail {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-width: 44px;
+  min-height: 44px;
+  padding-inline: 8px;
+  border-radius: 6px;
+  font-size: .8rem;
+  font-weight: 700;
+}
+.header-contact-link:hover { background: var(--surface); }
+.header-contact-link svg, .header-contact-gmail svg { width: 19px; height: 19px; flex: none; }
+.header-contact-whatsapp svg { color: #176745; }
+.header-contact-instagram svg { color: #953658; }
+@media (max-width: 700px) {
+  .header-contact { justify-content: center; }
+}
